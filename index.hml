@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BARN FIND — Foundation</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#222522;color:#e4dfd2;font:15px Arial,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+main{position:absolute;left:5%;top:12%;width:320px;background:#222522ed;padding:28px;border-left:4px solid #b65c32}
+h1{font-size:58px;line-height:.85;letter-spacing:-4px;margin:12px 0 25px}
+small{letter-spacing:3px;color:#b9b8a9}
+button{display:block;width:100%;text-align:left;background:#353a33;color:#e4dfd2;border:1px solid #626b49;padding:14px;margin:8px 0;cursor:pointer;font:inherit}
+button:hover{background:#b65c32}
+footer{position:absolute;bottom:20px;right:25px;font-size:12px;background:#222522;padding:10px}
+p{line-height:1.5}
+input{width:100%}
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<main id="panel">
+<small>RESTORATION / EXPLORATION</small>
+<h1>BARN<br>FIND</h1>
+<div id="menu"></div>
+</main>
+<footer id="status">FOUNDATION / 0.1.0</footer>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
